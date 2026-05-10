@@ -1,0 +1,22 @@
+1. Create Repository on GitHub
+- Click New Repository
+- Enter repository name
+- Example: school-management-system
+- Choose:
+         Public / Private
+- DO NOT tick:
+         README
+         .gitignore
+         License
+- Create repository
+
+2. Create Laravel Project
+- Open terminal / CMD: 
+   composer create-project laravel/laravel project-name
+   cd project-name
+   git init
+   git add .
+   git commit -m "Initial commit"
+   git remote add origin https://github.com/yourusername/alumni-system.git
+   git branch -M main
+   git push -u origin main
